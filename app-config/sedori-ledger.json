@@ -141,6 +141,104 @@
       "bodyWide": "いただいたご要望から、\n最新の版 (2.13.0) に次の点を入れました。\n\n・バーコードの読み取りで型番を入力\n　(型番の欄の右の印から・ライトプラン)\n　日本の本は、見つかれば書名も入ります\n・集計の「今月の利益」に、今日売れた分の利益も\n・集計の「累計損益」に、\n　手数料・送料を引いた収支も (記録がある時)",
       "titleEn": "Your requests, added",
       "bodyEn": "Thanks to your requests,\nversion 2.13.0 adds:\n\n• Barcode scanning (Lite plan): scan to fill in the model no. For books published in Japan, the title too when found\n• Profit from today's sales under \"Profit this month\" (Stats)\n• \"After fees & shipping\" under \"Net total\" (Stats), when you record fees or shipping"
+    },
+    {
+      "id": "requests-adopted-3-0-0",
+      "title": "ご要望を採用しました",
+      "body": "いただいたご要望から、\n最新の版 (3.0.0) に\n次の点を入れました。\n\n・検索窓に「11/3」と打つと、\n　その日の仕入れ・売上が出ます\n・仕入れ一覧をバーコードで探す\n　(ライトプラン・型番に番号がある時)\n・色で絞った仕入れ一覧から登録\n　すると、その色で入ります\n・固定手数料率に小数 (8.5% など)\n・経理用の明細 CSV に販売予定額\n　の列 (販売予定価格がある時)",
+      "bodyWide": "いただいたご要望から、\n最新の版 (3.0.0) に次の点を入れました。\n\n・検索窓に「11/3」のように日付を打つと、\n　その日に仕入れた物・売れた物が出ます\n・仕入れ一覧で、バーコードで商品を探せるように\n　(検索窓の右の印から・ライトプラン)\n　型番にバーコードの番号がある時に出ます\n・色で絞り込んだ仕入れ一覧から登録すると、\n　その色で入ります (売ると売上にも同じ色)\n・固定手数料率の設定に、小数の率 (8.5% など)\n・経理用の明細の CSV に「販売予定額」の列\n　(販売予定価格を入れている時だけ・いちばん右)",
+      "titleEn": "Your requests, added",
+      "bodyEn": "Thanks to your requests,\nversion 3.0.0 adds:\n\n• Search by date: type a date in the search box in Stock or Sold, written as the list shows it, to see that day's purchases or sales\n• Barcode search in Stock (Lite plan): tap the barcode icon in the search box, shown when a model no. is a barcode number\n• Items added while Stock is filtered by a color get that color flag, and keep it when sold\n• Decimal rates like 8.5% in fee presets\n• An \"Est. sale price\" column at the far right of the CSV in Stats > \"Records\", when you enter estimated sale prices"
+    },
+    {
+      "id": "poll-signup-2026-12",
+      "pollTitle": "Apple・Google で登録できたら\n使いますか？",
+      "pollBody": "今は登録なしで使えます。\nApple か Google のアカウントで登録すると、\nアプリを入れ直しても帳簿が戻るようにする案です。\n登録は任意で、しなくても今どおり使えます。\n回答は 12月25日 までです。",
+      "pollTitleEn": "Would you sign in with Apple or Google?",
+      "pollBodyEn": "You can use the app without signing up today. We're thinking of an optional sign-in with your Apple or Google account, so your ledger comes back even if you reinstall the app. Without it, the app works just as it does now.\nOpen until December 25.",
+      "pollL10n": {
+        "es": {
+          "title": "¿Iniciarías sesión con Apple o Google?",
+          "body": "Hoy usas la app sin registrarte. Pensamos en un inicio de sesión opcional con tu cuenta de Apple o Google, para que tu libro vuelva aunque reinstales la app. Sin él, la app funciona igual que ahora.\nPuedes responder hasta el 25 de diciembre.",
+          "choices": [
+            "Sí, lo usaría",
+            "Prefiero seguir como ahora",
+            "No estoy seguro"
+          ]
+        },
+        "pt-BR": {
+          "title": "Você entraria com Apple ou Google?",
+          "body": "Hoje você usa o app sem cadastro. Estamos pensando em um login opcional com sua conta Apple ou Google, para o livro-caixa voltar mesmo se você reinstalar o app. Sem ele, o app funciona como agora.\nVocê pode responder até 25 de dezembro.",
+          "choices": [
+            "Sim, eu usaria",
+            "Prefiro continuar como está",
+            "Não tenho certeza"
+          ]
+        },
+        "ko": {
+          "title": "Apple·Google 계정으로 로그인할 수 있다면 사용하시겠어요?",
+          "body": "지금은 가입 없이 사용할 수 있어요. Apple 또는 Google 계정으로 로그인하면 앱을 다시 설치해도 장부가 돌아오게 하는 방안을 검토하고 있어요. 로그인은 선택이며, 하지 않아도 지금처럼 사용할 수 있어요.\n12월 25일까지 답할 수 있어요.",
+          "choices": [
+            "사용할래요",
+            "지금 그대로가 좋아요",
+            "잘 모르겠어요"
+          ]
+        },
+        "zh-Hans": {
+          "title": "如果能用 Apple 或 Google 登录，你会使用吗？",
+          "body": "现在无需注册即可使用。我们正在考虑提供可选的 Apple 或 Google 账号登录，这样即使重新安装应用，账本也能恢复。登录是可选的，不登录也能像现在一样使用。\n回答截止到 12 月 25 日。",
+          "choices": [
+            "会使用",
+            "保持现状就好",
+            "不确定"
+          ]
+        },
+        "zh-Hant": {
+          "title": "如果能用 Apple 或 Google 登入，你會使用嗎？",
+          "body": "現在不需註冊即可使用。我們正在考慮提供可選的 Apple 或 Google 帳號登入，這樣即使重新安裝 App，帳本也能恢復。登入是可選的，不登入也能像現在一樣使用。\n回答截止至 12 月 25 日。",
+          "choices": [
+            "會使用",
+            "維持現狀就好",
+            "不確定"
+          ]
+        },
+        "th": {
+          "title": "ถ้าเข้าสู่ระบบด้วย Apple หรือ Google ได้ จะใช้ไหม",
+          "body": "ตอนนี้ใช้แอปได้โดยไม่ต้องสมัคร เรากำลังพิจารณาการเข้าสู่ระบบด้วยบัญชี Apple หรือ Google แบบไม่บังคับ เพื่อให้สมุดบัญชีกลับมาแม้จะติดตั้งแอปใหม่ ถ้าไม่เข้าสู่ระบบก็ใช้ได้เหมือนเดิม\nตอบได้ถึงวันที่ 25 ธันวาคม",
+          "choices": [
+            "ใช้",
+            "แบบเดิมก็พอ",
+            "ไม่แน่ใจ"
+          ]
+        },
+        "vi": {
+          "title": "Bạn có dùng đăng nhập bằng Apple hoặc Google không?",
+          "body": "Hiện bạn dùng ứng dụng mà không cần đăng ký. Chúng tôi đang cân nhắc cho đăng nhập tùy chọn bằng tài khoản Apple hoặc Google, để sổ được khôi phục kể cả khi cài lại ứng dụng. Không đăng nhập thì vẫn dùng như bây giờ.\nBạn có thể trả lời đến hết ngày 25/12.",
+          "choices": [
+            "Có, tôi sẽ dùng",
+            "Giữ như hiện tại là được",
+            "Không chắc"
+          ]
+        }
+      },
+      "until": "2026-12-25",
+      "choices": [
+        {
+          "id": "yes",
+          "label": "使う",
+          "labelEn": "Yes, I'd use it"
+        },
+        {
+          "id": "no",
+          "label": "今のままでいい",
+          "labelEn": "No, I'm fine as it is"
+        },
+        {
+          "id": "unsure",
+          "label": "分からない",
+          "labelEn": "Not sure"
+        }
+      ]
     }
   ],
   "photoUploadPaused": false
