@@ -242,11 +242,20 @@
     },
     {
       "id": "coming-3-1-0",
-      "title": "新機能、まもなく登場",
-      "body": "いただいたご要望から、\n次の更新で追加します。\n\n・アカウント登録(任意・無料)\n　帳簿を預けて新しい端末で戻す\n　(写真と領収書は除きます)\n・写真と領収書を3枚ずつ\n　(2枚目からスタンダード)\n・一覧に曜日、写真も大きめに\n・仕入れ一覧を「出品中」で絞る\n・「売却の詳細」に型番\n・仕入れ値を「合計」で入力\n\n機種変更の合言葉はなくなります。",
-      "bodyWide": "いただいたご要望から、次の更新で追加します。\n\n・アカウント登録 (任意・無料)\n　帳簿を預けて、新しい端末で戻せます\n　(写真と領収書は除きます)\n・商品の写真と領収書を、それぞれ3枚まで\n　(2枚目と3枚目はスタンダードプラン)\n・一覧の日付に曜日、写真も少し大きく\n・仕入れ一覧を「出品中」だけに絞り込み\n・「売却の詳細」に型番\n・個数が2個以上の時、仕入れ値を「合計」で入力\n\n機種変更の「合言葉」はなくなり、\nアカウントに代わります。",
-      "titleEn": "New features coming soon",
-      "bodyEn": "Based on your requests, the next update adds:\n\n• Optional, free account: back up your ledgers and restore them on a new device (photos and receipts excluded)\n• Up to 3 photos and 3 receipts per item (2nd and 3rd: Standard plan)\n• Show only \"Listed\" items in Stock\n• Model no. in \"Sale details\"\n• Enter a total cost for 2 or more units\n\nTransfer codes will be replaced by accounts.",
+      "title": "新機能を追加しました",
+      "body": "いただいたご要望から、\n最新の版で追加しました。\n\n・アカウント登録(任意・無料)\n　帳簿を預けて新しい端末で戻す\n　(写真と領収書は除きます)\n・写真と領収書を3枚ずつ\n　(2枚目からスタンダード)\n・一覧に曜日、写真も大きめに\n・仕入れ一覧を「出品中」で絞る\n・「売却の詳細」に型番\n・仕入れ値を「合計」で入力\n\n機種変更の合言葉はなくなります。",
+      "bodyWide": "いただいたご要望から、最新の版で追加しました。\n\n・アカウント登録 (任意・無料)\n　帳簿を預けて、新しい端末で戻せます\n　(写真と領収書は除きます)\n・商品の写真と領収書を、それぞれ3枚まで\n　(2枚目と3枚目はスタンダードプラン)\n・一覧の日付に曜日、写真も少し大きく\n・仕入れ一覧を「出品中」だけに絞り込み\n・「売却の詳細」に型番\n・個数が2個以上の時、仕入れ値を「合計」で入力\n\n機種変更の「合言葉」はなくなり、\nアカウントに代わります。",
+      "titleEn": "New features",
+      "bodyEn": "Based on your requests, the latest version adds:\n\n• Optional, free account: back up your ledgers and restore them on a new device (photos and receipts excluded)\n• Up to 3 photos and 3 receipts per item (2nd and 3rd: Standard plan)\n• Show only \"Listed\" items in Stock\n• Model no. in \"Sale details\"\n• Enter a total cost for 2 or more units\n\nAccounts replace transfer codes.",
+      "belowVersion": "3.1.0"
+    },
+    {
+      "id": "transfer-signin-3-1-0",
+      "title": "機種変更のご案内",
+      "body": "最新の版から、機種変更の\n合言葉はなくなりました。\n新しい端末では合言葉を\n受け取れません。\n\n機種変更の時は、この端末も\n最新の版に更新し、設定の\n「アカウント」でログインして\n「今すぐ預ける」を押してから、\n新しい端末で同じアカウントに\nログインしてください。\n(写真と領収書は移りません)",
+      "bodyWide": "最新の版から、機種変更の合言葉はなくなりました。\n新しい端末では合言葉を受け取れません。\n\n機種変更の時は、この端末も最新の版に更新し、\n設定の「アカウント」でログインして\n「今すぐ預ける」を押してください。\nそのあと、新しい端末で同じアカウントに\nログインすると帳簿を戻せます。\n(写真と領収書は移りません)",
+      "titleEn": "Changing devices",
+      "bodyEn": "Transfer codes are gone in the latest version, and a new device can't receive one.\n\nTo change devices, update this device to the latest version too, sign in under \"Account\" in Settings and tap \"Back up now\". Then sign in to the same account on the new device to restore your ledgers (photos and receipts are not moved).",
       "belowVersion": "3.1.0"
     }
   ],
